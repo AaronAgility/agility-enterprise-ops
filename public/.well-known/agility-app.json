@@ -1,0 +1,12 @@
+{
+  "name": "Enterprise Ops",
+  "documentationLink": "https://github.com/AaronAgility/agility-enterprise-ops",
+  "description": "Enterprise operations dashboard for Agility CMS showing instance metrics.",
+  "version": "1.0.0",
+  "__sdkVersion": "2.0.0",
+  "configValues": [],
+  "capabilities": {
+    "contentItemSidebar": true,
+    "installScreen": false
+  }
+}
